@@ -10,12 +10,12 @@
 	<name>crm-with-security-in-memory</name>
 
 	<properties>
-		<springframework.version>5.0.3.RELEASE</springframework.version>
-		<springsecurity.version>5.0.1.RELEASE</springsecurity.version>
+		<springframework.version>6.2.18</springframework.version>
+		<springsecurity.version>6.5.9</springsecurity.version>
 
 		<hibernate.version>5.4.1.Final</hibernate.version>
         <mysql.connector.version>5.1.40</mysql.connector.version>
-		<c3po.version>0.9.5.3</c3po.version>
+		<c3po.version>0.12.0</c3po.version>
 	
 		<maven.compiler.source>1.8</maven.compiler.source>
 		<maven.compiler.target>1.8</maven.compiler.target>
